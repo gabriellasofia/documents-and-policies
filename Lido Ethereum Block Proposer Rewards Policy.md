@@ -152,7 +152,7 @@ A validator that broadcasts no proposer preferences for a slot accepts no trustl
  
 #### D.5.3 – Trusted Track
  
-Builders and relays offering payments outside Ethereum's protocol guarantees must be approved through the Builder & Relay Allowed List, the successor to the MEV Boost Relay Allowed List (see section [D.4.1](#d41--mev-boost-relay-allowed-list)), maintained by the DAO through this Github repository and vetted by the [Curated Module Committee (CMC)](https://research.lido.fi/t/proposal-transition-the-lnosg-into-the-cmc/11341).
+Builders and relays offering payments outside Ethereum's protocol guarantees must be approved through the Builder & Relay Allowed List, the successor to the MEV Boost Relay Allowed List (see section [D.4.1](#d41--mev-boost-relay-allowed-list)), maintained through this Github repository and vetted by the [Curated Module Committee (CMC)](https://research.lido.fi/t/proposal-transition-the-lnosg-into-the-cmc/11341).
  
 - NOs may only enable trusted payments (`max_execution_payment > 0`) on entries for builders and relays on the Builder & Relay Allowed List.
 - NOs must configure at least one, and as many as possible, of the entries labeled "must use some", and any number of entries labeled "may use".
